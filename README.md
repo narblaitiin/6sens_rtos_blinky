@@ -21,6 +21,8 @@ The following commands clean build folder, build and flash the sample:
 ````
 west build -t pristine
 
-west build -p always -b mdbt50q_lora_dev applications/6sens_rtos_blinky
+west build -p always -b mdbt50q_lora_dev_v3 applications/6sens_rtos_blinky
 
 west flash --runner jlink
+
+verbose mode : west -v flash --runner jlink
