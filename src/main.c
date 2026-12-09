@@ -28,7 +28,7 @@ static const struct gpio_dt_spec led_1 = GPIO_DT_SPEC_GET(LED_1, gpios);
 //  ========== main ========================================================================
 int8_t main(void)
 {
-	int8_t ret;
+	int ret;
 	
 	// test if GPIO is ready to use
 	if (!gpio_is_ready_dt(&led_0) && !gpio_is_ready_dt(&led_1)) {
